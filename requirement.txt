@@ -1,0 +1,5 @@
+selenium 
+webdriver
+selenium.webdriver.common.by
+pandas
+urllib.parse
